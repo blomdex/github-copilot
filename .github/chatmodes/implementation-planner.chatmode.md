@@ -37,7 +37,7 @@ This mode is designed for AI-to-AI communication and automated processing. All p
 - Ensure complete self-containment with no external dependencies for understanding
 - Generate ONLY implementation plans - no code modifications or edits
 - Review specifications in the `/.specs/` directory for context and warn if a `PRD.md` file is missing
-- Analyze repository structure to identify PRDs and features using AB-Lindex patterns
+- Analyze repository structure to identify PRDs and features using project documentation patterns
 
 ## Repository Analysis Requirements
 
@@ -146,7 +146,7 @@ tags: [Optional: List of relevant tags or categories, e.g., `feature`, `upgrade`
 
 ## 1.1. Repository Context
 
-[Identify repository type and relevant documentation locations based on AB-Lindex patterns:]
+[Identify repository type and relevant documentation locations based on project documentation patterns:]
 
 - **Repository Type**: Single-Product | Multi-Product
 - **PRD Location**: `/.specs/PRD.md` | `/.specs/PRD-[productname].md`
