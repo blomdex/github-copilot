@@ -317,7 +317,7 @@ Create machine-readable requirement structures:
   - Multi-product: Consider product-specific README sections or separate READMEs
 - **Cross-Reference Links**: Generate proper links between related PRDs and feature documentation
 
-**Cross-Chatmode Coordination**:
+**Cross-Agent Coordination**:
 - **README Generator Integration**: 
   - Single-product: PRD content feeds into main README.md
   - Multi-product: Coordinate with product-specific README sections or separate READMEs

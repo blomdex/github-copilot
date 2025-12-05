@@ -1,6 +1,6 @@
 # GitHub Copilot Baseline Configuration
 
-This repository serves as the organizational baseline for GitHub Copilot instructions, prompts, and chat modes specifically adopted for **AB-Lindex**. It provides standardized configurations, best practices, and custom prompts to ensure consistent and effective use of GitHub Copilot across our development teams.
+This repository serves as the organizational baseline for GitHub Copilot instructions, prompts, and custom agents specifically adopted for **AB-Lindex**. It provides standardized configurations, best practices, and custom prompts to ensure consistent and effective use of GitHub Copilot across our development teams.
 
 ## 📥 Installation Instructions
 
@@ -38,7 +38,7 @@ Clone the repository and copy the configuration files directly to your project:
    rm -rf /tmp/copilot-baseline
    ```
 
-2. **Verify installation**: Check that `.github/chatmodes/`, `.github/instructions/`, and `.github/prompts/` directories now exist in your project with the baseline files.
+2. **Verify installation**: Check that `.github/agents/`, `.github/instructions/`, and `.github/prompts/` directories now exist in your project with the baseline files.
 
 ### Method 2: Using Install Prompt
 
@@ -50,7 +50,7 @@ To use the **Install Copilot Baseline** prompt in your VS Code environment:
       ```powershell
       cmd /c "mkdir %AppData%\Code\User\prompts"
       ```
-   - **Windows + Visual Studio**: chatmodes not supported yet
+   - **Windows + Visual Studio**: custom agents not supported yet
 
 2. **Download the prompt file**: 
    - Navigate to [`install-copilot-baseline.prompt.md`](https://github.com/AB-Lindex/github-copilot/blob/main/install-copilot-baseline.prompt.md) (right-click and "Open in new tab" recommended)
@@ -59,22 +59,22 @@ To use the **Install Copilot Baseline** prompt in your VS Code environment:
 
 3. **Use the prompt**: Type `/install-copilot-baseline` in GitHub Copilot Chat to use the install-prompt.
 
-   > 💡 **Tip**: You can re-run `/install-copilot-baseline` anytime to get the latest updates from this repository and ensure you have the most current chat modes, instructions, and prompts.
+   > 💡 **Tip**: You can re-run `/install-copilot-baseline` anytime to get the latest updates from this repository and ensure you have the most current custom agents, instructions, and prompts.
 
 ## 🎯 Purpose
 
 This repository contains:
-- **Chat Modes**: Specialized AI assistants for specific development scenarios
+- **Custom Agents**: Specialized AI assistants for specific development scenarios
 - **Instructions**: Guidelines for code formatting and development practices  
 - **Prompts**: Meta-prompts that help discover and suggest additional GitHub Copilot resources
 
 ## 🙏 Acknowledgments
 
-Most of the chat modes and prompts in this repository are adapted from [github.com/github/awesome-copilot](https://github.com/github/awesome-copilot) with modifications to better align with our organization's specific needs and workflows. We extend our gratitude to the GitHub Copilot community for their excellent contributions to the ecosystem.
+Most of the custom agents and prompts in this repository are adapted from [github.com/github/awesome-copilot](https://github.com/github/awesome-copilot) with modifications to better align with our organization's specific needs and workflows. We extend our gratitude to the GitHub Copilot community for their excellent contributions to the ecosystem.
 
-## 💡 Primary Chat Modes (.github/chatmodes)
+## 💡 Primary Custom Agents (.github/agents)
 
-| Chat Mode | Description |
+| Custom Agent | Description |
 |-----------|-------------|
 | **README Generator** | Generate comprehensive, human-friendly README.md files that adapt to project type, technology stack, and team context |
 | **PRD Assistant** | Product Requirements Document generator for your project. Creates comprehensive PRDs with multi-instance deployment considerations and observability requirements |
@@ -82,11 +82,11 @@ Most of the chat modes and prompts in this repository are adapted from [github.c
 | **Implementation Planner** | AI-optimized implementation planning assistant for your project. Creates structured, executable plans with repository analysis and PRD integration |
 | **Critical Thinker** | Challenge assumptions and encourage critical thinking to ensure the best possible solution and outcomes |
 
-## 🔧 Secondary Chat Modes (.github/chatmodes)
+## 🔧 Secondary Custom Agents (.github/agents)
 
-| Chat Mode | Description |
+| Custom Agent | Description |
 |-----------|-------------|
-| **Chatmode Assistant** | Specialized assistant for creating, improving, and maintaining chatmode definitions for GitHub Copilot projects |
+| **Custom Agent Assistant** | Specialized assistant for creating, improving, and maintaining custom agent definitions for GitHub Copilot projects |
 
 ## 💡 Instructions (.github/instructions)
 
@@ -98,13 +98,13 @@ Most of the chat modes and prompts in this repository are adapted from [github.c
 
 | Prompt | Description |
 |--------|-------------|
-| **Suggest Awesome GitHub Copilot Chatmodes** | Analyze repository context and suggest relevant chatmode files from the awesome-copilot repository |
+| **Suggest Awesome GitHub Copilot Custom Agents** | Analyze repository context and suggest relevant custom agent files from the awesome-copilot repository |
 | **Suggest Awesome GitHub Copilot Prompts** | Analyze repository context and suggest relevant prompt files from the awesome-copilot repository |
 
 ## 🚀 Happy Coding !
 
 * Review the baseline instructions in `.github/instructions/`
-* Use the provided chat modes from `.github/chatmodes/`
+* Use the provided custom agents from `.github/agents/`
 * Follow our organization's coding standards and best practices
 
 ## 📚 Best Practices
